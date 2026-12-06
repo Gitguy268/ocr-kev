@@ -1,0 +1,16 @@
+OCR-KEV
+Copyright (c) 2026 Lucas Van De Weerd. Code under the MIT License (see LICENSE).
+
+Bundled at build time, each under its own licence:
+- Kev source code, jaredpalmer/kev at 556167b5b151152cb4101629e25d883e9ead5094, Apache License 2.0.
+  https://github.com/jaredpalmer/kev
+- Kev-0.8B adapter, jaredpalmer/kev-0.8b at 9a45d25eb2ab761841196625383fa1dff0e56c1e, Apache License 2.0.
+- Qwen3.5-0.8B-Base, Qwen/Qwen3.5-0.8B-Base at dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68, Apache License 2.0.
+- Xiaomi-OCR-0-Mirage, Lucasgitguy-co/Xiaomi-OCR-0-Mirage at b8cca5412d8e1359cefe8e635898aeef05bec88a,
+  Apache License 2.0 (built on xiaomi-research/Xiaomi-OCR-0 and Qwen3.5-0.8B).
+- Optional line boxes use the cactus-compute package (Apache License 2.0).
+
+Training data: RVL-CDIP sample, nielsr/rvl_cdip_10_examples_per_class. RVL-CDIP is a subset of the
+IIT-CDIP Test Collection; the pages themselves are not redistributed here.
+
+Not affiliated with or endorsed by Xiaomi, Alibaba/Qwen or the Kev authors.
