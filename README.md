@@ -16,7 +16,7 @@ The types are letter, form, email, handwritten, advertisement, scientific report
 
 ## Build and run
 
-You need Python 3.12 or newer, [uv](https://docs.astral.sh/uv/) and about 8 GB of free disk. `build.py` downloads the models from Hugging Face and the Kev source from GitHub, checks every file against the SHA-256 list in `manifest.json` and writes one self-contained archive.
+You need Python 3.13 or newer (older versions can't import a zip archive over 2 GB), [uv](https://docs.astral.sh/uv/) and about 8 GB of free disk. `build.py` downloads the models from Hugging Face and the Kev source from GitHub, checks every file against the SHA-256 list in `manifest.json` and writes one self-contained archive.
 
 ```sh
 python3 -m pip install huggingface_hub
