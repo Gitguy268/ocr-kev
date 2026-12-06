@@ -26,7 +26,7 @@ python3 OCR-KEV.pyz search "invoice total" --kind invoice
 python3 OCR-KEV.pyz info       # model revisions and training report
 ```
 
-On first run, uv installs the pinned runtime (PyTorch, transformers, peft) and the archive unpacks its models to `~/Library/Caches/ocr-kev`. Use `--root DIR` to keep the index and inbox somewhere else, `--inbox DIR` to watch another folder, and `--boxes` to also store line boxes. PDF pages render with `pdftoppm` if it is installed and with pypdfium2 otherwise. OCR uses Metal or CUDA when available. Kev runs on the CPU on macOS.
+On first run, uv installs the pinned runtime (PyTorch, transformers, peft) and the archive unpacks its models to `~/Library/Caches/ocr-kev`. Use `--root DIR` to keep the index and inbox somewhere else, `--inbox DIR` to watch another folder, and `--boxes` to also store line boxes. Boxes use the cactus-compute package with its usage counts turned off (`CACTUS_TELEMETRY=0`). PDF pages render with `pdftoppm` if it is installed and with pypdfium2 otherwise. OCR uses Metal or CUDA when available. Kev runs on the CPU on macOS.
 
 ## Training
 
